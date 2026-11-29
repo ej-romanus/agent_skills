@@ -88,10 +88,10 @@
       "card_id": 1795965742174,
       "state": 2,
       "step": null,
-      "stability": 0.1688774512073012,
-      "difficulty": 9.452295771609876,
-      "due": "2026-11-30T15:33:16.224576+00:00",
-      "last_review": "2026-11-29T15:33:16.224576+00:00"
+      "stability": 0.19947322256372596,
+      "difficulty": 9.438071845135104,
+      "due": "2026-11-30T15:35:56.867117+00:00",
+      "last_review": "2026-11-29T15:35:56.867117+00:00"
     },
     "5.1.2(d)": {
       "card_id": 1795965743268,
@@ -253,6 +253,12 @@
       "grade": "again",
       "time": "2026-11-29T15:33:16+00:00",
       "note": "Loop of Henle teaching: derived medulla low psi, ascending limb Na+/Cl- + impermeable, descending limb water loss, multiplier feedback (own carrier reasoning). Could not place concentration step in collecting duct (said DCT, then descending limb) - told directly"
+    },
+    {
+      "ref": "5.1.2(c)",
+      "grade": "good",
+      "time": "2026-11-29T15:35:56+00:00",
+      "note": "Loop diuretic application: higher medulla psi -> less water leaves collecting duct -> large dilute urine. Correct, right after explanation"
     }
   ]
 }
