@@ -44,9 +44,9 @@
       "state": 2,
       "step": null,
       "stability": 0.5141893917269943,
-      "difficulty": 8.36223636507158,
-      "due": "2026-11-30T14:44:37.387929+00:00",
-      "last_review": "2026-11-29T14:44:37.387929+00:00"
+      "difficulty": 8.898004548645964,
+      "due": "2026-11-30T14:50:49.623308+00:00",
+      "last_review": "2026-11-29T14:50:49.623308+00:00"
     },
     "5.1.1(c)": {
       "card_id": 1795963475228,
@@ -109,6 +109,12 @@
       "grade": "good",
       "time": "2026-11-29T14:44:37+00:00",
       "note": "Nerve-agent application: ACh builds up, continuous stimulation - unprompted"
+    },
+    {
+      "ref": "5.1.1(b)",
+      "grade": "hard",
+      "time": "2026-11-29T14:50:49+00:00",
+      "note": "Nerve vs hormone comparison: adrenaline widespread+lasting unprompted; nerve fast+local needed one follow-up"
     }
   ]
 }
