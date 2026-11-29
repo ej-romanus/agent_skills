@@ -35,9 +35,9 @@
       "state": 2,
       "step": null,
       "stability": 2.3065,
-      "difficulty": 2.118103970459016,
-      "due": "2026-12-01T14:44:34.133495+00:00",
-      "last_review": "2026-11-29T14:44:34.133495+00:00"
+      "difficulty": 4.752858488532557,
+      "due": "2026-12-01T15:07:00.878208+00:00",
+      "last_review": "2026-11-29T15:07:00.878208+00:00"
     },
     "5.1.1(b)": {
       "card_id": 1795963474767,
@@ -139,6 +139,12 @@
       "grade": "good",
       "time": "2026-11-29T15:02:33+00:00",
       "note": "Positive feedback: amplifies change away from set point so not homeostatic; rapid all-or-nothing; clotting + oxytocin examples - unprompted"
+    },
+    {
+      "ref": "5.1.1(a)",
+      "grade": "hard",
+      "time": "2026-11-29T15:07:00+00:00",
+      "note": "Plant root/leaf application: needed 2 follow-ups. Thought photosynthesis drives transpiration; said phloem carries root->leaf signal. Got stomata closing + CO2 trade-off, xylem route"
     }
   ]
 }
