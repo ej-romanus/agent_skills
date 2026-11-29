@@ -1,0 +1,2 @@
+fsrs==6.3.4
+openpyxl

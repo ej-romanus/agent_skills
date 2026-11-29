@@ -9,6 +9,10 @@ with instructions for the agent.
 - **socratic-tutor** — turns an LLM into a strict personal tutor that teaches a
   topic of your choice using the Socratic method: a diagnostic, a skill map with
   levels 0-5, one question at a time, spaced review, and a final assessment.
+- **socratic-tutor-fsrs** — socratic-tutor applied to OCR A Level Biology A
+  (H420) spec points, with [FSRS](https://github.com/open-spaced-repetition/py-fsrs)
+  scheduling when each spec point is re-tested. Progress is tracked in
+  `progress/` (spreadsheet, FSRS state, and `fsrs_tutor.py`).
 
 ## How to use
 
