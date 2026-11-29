@@ -52,10 +52,10 @@
       "card_id": 1795963475228,
       "state": 2,
       "step": null,
-      "stability": 1.3358997622047517,
-      "difficulty": 5.102286904192293,
-      "due": "2026-11-30T14:59:33.396119+00:00",
-      "last_review": "2026-11-29T14:59:33.396119+00:00"
+      "stability": 1.3771622371865915,
+      "difficulty": 5.0924129865849395,
+      "due": "2026-11-30T15:02:33.388574+00:00",
+      "last_review": "2026-11-29T15:02:33.388574+00:00"
     },
     "5.1.1(d)": {
       "card_id": 1795963475711,
@@ -133,6 +133,12 @@
       "grade": "good",
       "time": "2026-11-29T14:59:33+00:00",
       "note": "Resolved overshoot: time lag to detect return to set point -> overshoot -> opposite corrective response (vasodilation, lower metabolic rate)"
+    },
+    {
+      "ref": "5.1.1(c)",
+      "grade": "good",
+      "time": "2026-11-29T15:02:33+00:00",
+      "note": "Positive feedback: amplifies change away from set point so not homeostatic; rapid all-or-nothing; clotting + oxytocin examples - unprompted"
     }
   ]
 }
