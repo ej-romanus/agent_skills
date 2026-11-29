@@ -62,9 +62,9 @@
       "state": 2,
       "step": null,
       "stability": 1.3771622371865915,
-      "difficulty": 5.0924129865849395,
-      "due": "2026-11-30T14:57:43.292560+00:00",
-      "last_review": "2026-11-29T14:57:43.292560+00:00"
+      "difficulty": 6.727343416237096,
+      "due": "2026-11-30T15:11:13.217137+00:00",
+      "last_review": "2026-11-29T15:11:13.217137+00:00"
     }
   },
   "log": [
@@ -145,6 +145,12 @@
       "grade": "hard",
       "time": "2026-11-29T15:07:00+00:00",
       "note": "Plant root/leaf application: needed 2 follow-ups. Thought photosynthesis drives transpiration; said phloem carries root->leaf signal. Got stomata closing + CO2 trade-off, xylem route"
+    },
+    {
+      "ref": "5.1.1(d)",
+      "grade": "hard",
+      "time": "2026-11-29T15:11:13+00:00",
+      "note": "Cold response chain: detection, hypothalamus, vasoconstriction, hair erector/air insulation, shivering unprompted. Reduced sweating + raised metabolic rate needed a follow-up. Behavioural responses not given."
     }
   ]
 }
