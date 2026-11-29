@@ -52,10 +52,10 @@
       "card_id": 1795963475228,
       "state": 2,
       "step": null,
-      "stability": 1.2931,
-      "difficulty": 5.112170705601056,
-      "due": "2026-11-30T14:44:35.193447+00:00",
-      "last_review": "2026-11-29T14:44:35.193447+00:00"
+      "stability": 1.3358997622047517,
+      "difficulty": 5.102286904192293,
+      "due": "2026-11-30T14:59:33.396119+00:00",
+      "last_review": "2026-11-29T14:59:33.396119+00:00"
     },
     "5.1.1(d)": {
       "card_id": 1795963475711,
@@ -127,6 +127,12 @@
       "grade": "good",
       "time": "2026-11-29T14:57:43+00:00",
       "note": "Devil's advocate: ectotherm advantage - less food energy spent on heat, more to growth, less food needed vs same-size endotherm - unprompted"
+    },
+    {
+      "ref": "5.1.1(c)",
+      "grade": "good",
+      "time": "2026-11-29T14:59:33+00:00",
+      "note": "Resolved overshoot: time lag to detect return to set point -> overshoot -> opposite corrective response (vasodilation, lower metabolic rate)"
     }
   ]
 }
