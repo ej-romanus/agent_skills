@@ -97,10 +97,10 @@
       "card_id": 1795965743268,
       "state": 2,
       "step": null,
-      "stability": 0.212,
-      "difficulty": 7.604209769076838,
-      "due": "2026-11-30T15:57:46.990502+00:00",
-      "last_review": "2026-11-29T15:57:46.990502+00:00"
+      "stability": 1.2008773424660457,
+      "difficulty": 8.39479117018528,
+      "due": "2026-12-03T13:57:14.047157+00:00",
+      "last_review": "2026-12-02T13:57:14.047157+00:00"
     },
     "5.1.2(e)": {
       "card_id": 1795965743791,
@@ -289,6 +289,12 @@
       "grade": "good",
       "time": "2026-12-02T13:53:55+00:00",
       "note": "Spaced review (medulla water potential data): ascending limb Na+/Cl- + impermeable, descending water out, multiplier, collecting duct concentrates - unprompted. Didn't say ions pumped most at bottom or that duct permeability needs ADH"
+    },
+    {
+      "ref": "5.1.2(d)",
+      "grade": "hard",
+      "time": "2026-12-02T13:57:14+00:00",
+      "note": "Spaced review (drinking 2 L): direction, osmoreceptors in hypothalamus, posterior pituitary, less ADH, aquaporins - unprompted. Said ADH enters duct cells (binds surface receptors); didn't state large dilute urine"
     }
   ]
 }
