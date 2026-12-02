@@ -34,10 +34,10 @@
       "card_id": 1795963474162,
       "state": 2,
       "step": null,
-      "stability": 2.3065,
-      "difficulty": 4.752858488532557,
-      "due": "2026-12-01T15:07:00.878208+00:00",
-      "last_review": "2026-11-29T15:07:00.878208+00:00"
+      "stability": 8.39604480040517,
+      "difficulty": 4.743333999340863,
+      "due": "2026-12-12T14:28:55.869761+00:00",
+      "last_review": "2026-12-02T14:28:55.869761+00:00"
     },
     "5.1.1(b)": {
       "card_id": 1795963474767,
@@ -325,6 +325,12 @@
       "grade": "good",
       "time": "2026-12-02T14:24:15+00:00",
       "note": "Spaced review (dialysis vs transplant): availability, time, diet, normal life, immunosuppressants + infection, rejection via non-self antigens - unprompted. Missed heparin, tissue matching, donor shortage, cost"
+    },
+    {
+      "ref": "5.1.1(a)",
+      "grade": "good",
+      "time": "2026-12-02T14:28:55+00:00",
+      "note": "Spaced review (yeast vs liver cell + insulin): specialisation, coordination, narrow limits, unicellular contrast - unprompted. Didn't make explicit that detection (pancreas) and response (liver) are in different places"
     }
   ]
 }
