@@ -79,10 +79,10 @@
       "card_id": 1795965741650,
       "state": 2,
       "step": null,
-      "stability": 1.2931,
-      "difficulty": 5.112170705601056,
-      "due": "2026-11-30T15:22:21.613459+00:00",
-      "last_review": "2026-11-29T15:22:21.613459+00:00"
+      "stability": 4.469455348270163,
+      "difficulty": 6.7404595108297,
+      "due": "2026-12-07T14:19:25.730534+00:00",
+      "last_review": "2026-12-02T14:19:25.730534+00:00"
     },
     "5.1.2(c)": {
       "card_id": 1795965742174,
@@ -313,6 +313,12 @@
       "grade": "good",
       "time": "2026-12-02T14:10:22+00:00",
       "note": "Spaced review (marathon, hot/humid): sweating+latent heat, vasodilation, hairs flat, lower metabolic rate, humidity slows evaporation - unprompted. Said 'arteries' (arterioles); no detection step or behaviour; humidity reason lacked vapour gradient"
+    },
+    {
+      "ref": "5.1.2(b)",
+      "grade": "hard",
+      "time": "2026-12-02T14:19:25+00:00",
+      "note": "Spaced review (amino acid journey): portal vein, hepatocytes, deamination -> keto acid + ammonia, ornithine cycle -> urea, kidney - unprompted. Missed CO2 in ornithine cycle, hepatic vein/renal artery; keto acid fate needed a follow-up"
     }
   ]
 }
