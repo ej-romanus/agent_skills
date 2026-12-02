@@ -52,10 +52,10 @@
       "card_id": 1795963475228,
       "state": 2,
       "step": null,
-      "stability": 1.3771622371865915,
-      "difficulty": 5.0924129865849395,
-      "due": "2026-11-30T15:02:33.388574+00:00",
-      "last_review": "2026-11-29T15:02:33.388574+00:00"
+      "stability": 6.739483616396881,
+      "difficulty": 5.082548942895193,
+      "due": "2026-12-08T14:05:34.968714+00:00",
+      "last_review": "2026-12-02T14:05:34.968714+00:00"
     },
     "5.1.1(d)": {
       "card_id": 1795963475711,
@@ -301,6 +301,12 @@
       "grade": "good",
       "time": "2026-12-02T14:02:36+00:00",
       "note": "Spaced review (insulin vs ACh): route, speed, spread, duration, receptor specificity, acetylcholinesterase - all unprompted. Minor: ACh targets also muscle"
+    },
+    {
+      "ref": "5.1.1(c)",
+      "grade": "good",
+      "time": "2026-12-02T14:05:34+00:00",
+      "note": "Spaced review (temp graph after cold pool): negative feedback loop + overshoot due to delay -> opposite correction, unprompted. Wording: 'receptors detect the negative feedback'"
     }
   ]
 }
