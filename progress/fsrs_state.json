@@ -43,10 +43,10 @@
       "card_id": 1795963474767,
       "state": 2,
       "step": null,
-      "stability": 0.5141893917269943,
-      "difficulty": 8.898004548645964,
-      "due": "2026-11-30T14:50:49.623308+00:00",
-      "last_review": "2026-11-29T14:50:49.623308+00:00"
+      "stability": 1.9811257044926591,
+      "difficulty": 8.884334913394156,
+      "due": "2026-12-04T14:02:36.609412+00:00",
+      "last_review": "2026-12-02T14:02:36.609412+00:00"
     },
     "5.1.1(c)": {
       "card_id": 1795963475228,
@@ -295,6 +295,12 @@
       "grade": "hard",
       "time": "2026-12-02T13:57:14+00:00",
       "note": "Spaced review (drinking 2 L): direction, osmoreceptors in hypothalamus, posterior pituitary, less ADH, aquaporins - unprompted. Said ADH enters duct cells (binds surface receptors); didn't state large dilute urine"
+    },
+    {
+      "ref": "5.1.1(b)",
+      "grade": "good",
+      "time": "2026-12-02T14:02:36+00:00",
+      "note": "Spaced review (insulin vs ACh): route, speed, spread, duration, receptor specificity, acetylcholinesterase - all unprompted. Minor: ACh targets also muscle"
     }
   ]
 }
