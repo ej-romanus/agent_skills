@@ -61,10 +61,10 @@
       "card_id": 1795963475711,
       "state": 2,
       "step": null,
-      "stability": 1.3771622371865915,
-      "difficulty": 6.727343416237096,
-      "due": "2026-11-30T15:11:13.217137+00:00",
-      "last_review": "2026-11-29T15:11:13.217137+00:00"
+      "stability": 5.255455979302938,
+      "difficulty": 6.715844442117697,
+      "due": "2026-12-07T14:10:22.031439+00:00",
+      "last_review": "2026-12-02T14:10:22.031439+00:00"
     },
     "5.1.2(a)": {
       "card_id": 1795965741131,
@@ -307,6 +307,12 @@
       "grade": "good",
       "time": "2026-12-02T14:05:34+00:00",
       "note": "Spaced review (temp graph after cold pool): negative feedback loop + overshoot due to delay -> opposite correction, unprompted. Wording: 'receptors detect the negative feedback'"
+    },
+    {
+      "ref": "5.1.1(d)",
+      "grade": "good",
+      "time": "2026-12-02T14:10:22+00:00",
+      "note": "Spaced review (marathon, hot/humid): sweating+latent heat, vasodilation, hairs flat, lower metabolic rate, humidity slows evaporation - unprompted. Said 'arteries' (arterioles); no detection step or behaviour; humidity reason lacked vapour gradient"
     }
   ]
 }
