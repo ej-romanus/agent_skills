@@ -115,10 +115,10 @@
       "card_id": 1795965744334,
       "state": 2,
       "step": null,
-      "stability": 1.2931,
-      "difficulty": 5.112170705601056,
-      "due": "2026-11-30T15:22:24.274764+00:00",
-      "last_review": "2026-11-29T15:22:24.274764+00:00"
+      "stability": 6.574701842817031,
+      "difficulty": 5.102286904192293,
+      "due": "2026-12-07T13:46:11.456186+00:00",
+      "last_review": "2026-12-02T13:46:11.456186+00:00"
     }
   },
   "log": [
@@ -277,6 +277,12 @@
       "grade": "hard",
       "time": "2026-11-29T16:05:59+00:00",
       "note": "Effects of kidney failure: proteinuria (glomerulus) after self-correction; BP initially blamed on over-reabsorption in collecting duct, corrected after follow-up; oedema via hydrostatic vs oncotic pressure + protein loss - own reasoning"
+    },
+    {
+      "ref": "5.1.2(f)",
+      "grade": "good",
+      "time": "2026-12-02T13:46:11+00:00",
+      "note": "Pregnancy test: mobile Ab binds hCG, complex flows to fixed anti-hCG Ab, beads collect -> line; control line binds mobile Ab itself - unprompted. Didn't say why no line without hCG or that control shows the test worked"
     }
   ]
 }
