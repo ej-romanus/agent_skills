@@ -88,10 +88,10 @@
       "card_id": 1795965742174,
       "state": 2,
       "step": null,
-      "stability": 0.19947322256372596,
-      "difficulty": 9.438071845135104,
-      "due": "2026-11-30T15:35:56.867117+00:00",
-      "last_review": "2026-11-29T15:35:56.867117+00:00"
+      "stability": 0.9342423901495249,
+      "difficulty": 9.423862142586806,
+      "due": "2026-12-03T13:53:55.237967+00:00",
+      "last_review": "2026-12-02T13:53:55.237967+00:00"
     },
     "5.1.2(d)": {
       "card_id": 1795965743268,
@@ -283,6 +283,12 @@
       "grade": "good",
       "time": "2026-12-02T13:46:11+00:00",
       "note": "Pregnancy test: mobile Ab binds hCG, complex flows to fixed anti-hCG Ab, beads collect -> line; control line binds mobile Ab itself - unprompted. Didn't say why no line without hCG or that control shows the test worked"
+    },
+    {
+      "ref": "5.1.2(c)",
+      "grade": "good",
+      "time": "2026-12-02T13:53:55+00:00",
+      "note": "Spaced review (medulla water potential data): ascending limb Na+/Cl- + impermeable, descending water out, multiplier, collecting duct concentrates - unprompted. Didn't say ions pumped most at bottom or that duct permeability needs ADH"
     }
   ]
 }
